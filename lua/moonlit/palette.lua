@@ -1,0 +1,45 @@
+local M = {
+  cursor = "#ff00ff",
+  dim_cursor = "#7b007b",
+  bg = "#000312",
+
+  ui_bg = "#242f44",
+  ui_bg_dark = "#050b1d",
+  ui_bg_selected = "#102a70",
+  select = "#061541",
+
+  info = "#05a6a3",
+  constant = "#7f94ff",
+  string = "#ee518a",
+  diff_add = "#33b074",
+  hint = "#3b9eff",
+  error = "#d7004b",
+  warning = "#cd6000",
+  keyword = "#b68067",
+  mut = "#c76f8b",
+  docs = "#437573",
+  docs_highlight = "#a58f23",
+
+  p1 = "#111111",
+  p2 = "#191919",
+  p3 = "#222222",
+  p3_blue = "#132042",
+  p4 = "#2a2a2a",
+  p5 = "#313131",
+  p6 = "#3a3a3a",
+  p6_purple = "#4d2d4c",
+  p7 = "#484848",
+  p8 = "#606060",
+  p9 = "#6e6e6e",
+  p10 = "#7b7b7b",
+  p11 = "#b4b4b4",
+  p11_green = "#8cc0bd",
+  p12 = "#eeeeee",
+
+  p11_blue = "#a6b2d3",
+  p10_orange = "#807970",
+  p11_orange = "#c8ae91",
+  p12_orange = "#ffe9d2",
+}
+
+return M
